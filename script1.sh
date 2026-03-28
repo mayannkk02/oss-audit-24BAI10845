@@ -1,9 +1,9 @@
 #!/bin/bash
 # Script 1: System Identity Report
-# Author: Chitpal Singh
+# Author: Mayank Banwale
 
 # Store student and software details
-STUDENT_NAME="Chitpal Singh"
+STUDENT_NAME="Mayank Banwale"
 SOFTWARE_CHOICE="VLC Media Player"
 
 # Collect system information

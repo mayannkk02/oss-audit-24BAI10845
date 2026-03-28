@@ -1,6 +1,6 @@
 #!/bin/bash
 # Script 5: Open Source Manifesto Generator
-# Author: Chitpal Singh
+# Author: Mayank Banwale
 
 echo "Answer the following questions:"
 echo ""

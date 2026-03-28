@@ -1,9 +1,9 @@
 # Open Source Audit — VLC Media Player
 
 ## Student Details
-- Name: Chitpal Singh
-- Registration Number: 24BEC10066
-- Slot: B22
+- Name: Mayank Banwale
+- Registration Number: 24BAI10845
+- Slot: E11
 - Software Chosen: VLC Media Player
 
 ---
@@ -48,7 +48,7 @@ Other required tools (usually pre-installed):
    sudo apt install vlc -y
 
 4. Navigate to project folder:
-   cd ~/oss-audit-24BEC10066
+   cd ~/oss-audit-24BAI10845
 
 5. Give execution permission to scripts:
    chmod +x *.sh

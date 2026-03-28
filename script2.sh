@@ -1,6 +1,6 @@
 #!/bin/bash
 # Script 2: FOSS Package Inspector
-# Author: Chitpal Singh
+# Author: Mayank Banwale
 
 # Take package name as input
 PACKAGE=$1

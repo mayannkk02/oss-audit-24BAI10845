@@ -1,6 +1,6 @@
 #!/bin/bash
 # Script 4: Log File Analyzer
-# Author: Chitpal Singh
+# Author: Mayank Banwale
 
 # Get logfile from argument
 LOGFILE=$1

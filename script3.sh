@@ -1,6 +1,6 @@
 #!/bin/bash
 # Script 3: Disk and Permission Auditor
-# Author: Chitpal Singh
+# Author: Mayank Banwale
 
 # List of directories to check
 DIRS=("/etc" "/var/log" "/home" "/usr/bin" "/tmp")
